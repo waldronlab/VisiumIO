@@ -137,7 +137,7 @@ compareBarcodes <- function(
         identical(length(processing), 2L)
     )
     format <- match.arg(format)
-    res <- structure(vector("list", length = 2L), .Names = processing)
+    res <- structure(vector("list", length = 2L), names = processing)
     if (!missing(spacerangerOut)) {
         if (isScalarCharacter(spacerangerOut))
             stopifnot(dir.exists(spacerangerOut))
